@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 264" width="680" height="264" font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="264" fill="#ffffff"/>
+
+  <text x="44" y="24" font-size="14" font-weight="500" fill="#1a1a1a">每一行的水平位移量，等于 tanθ 乘以它到倾斜轴的距离</text>
+
+  <text x="90" y="48" font-size="12" fill="#6b7280">原字形</text>
+  <text x="351" y="48" font-size="12" fill="#6b7280">skewX(20deg) 之后</text>
+
+  <rect x="90" y="60" width="160" height="160" rx="2" fill="#eef0f3" stroke="#d6dae0" stroke-width="0.5"/>
+
+  <polygon points="351,60 511,60 569,220 409,220" fill="#eef0f3" stroke="#d6dae0" stroke-width="0.5"/>
+
+  <line x1="90" y1="140" x2="540" y2="140" stroke="#ef6c3a" stroke-width="1.5" fill="none"/>
+
+  <line x1="351" y1="60" x2="322" y2="60" stroke="#1a1a1a" stroke-width="1" fill="none" marker-end="url(#arw)"/>
+  <text x="316" y="60" font-size="12" fill="#1a1a1a" text-anchor="end" dominant-baseline="central">−29px</text>
+
+  <line x1="540" y1="220" x2="569" y2="220" stroke="#1a1a1a" stroke-width="1" fill="none" marker-end="url(#arw)"/>
+  <text x="575" y="220" font-size="12" fill="#1a1a1a" dominant-baseline="central">+29px</text>
+
+  <text x="44" y="244" font-size="12" fill="#6b7280">橙色横线是倾斜轴，它上面的点水平位移为零</text>
+</svg>
