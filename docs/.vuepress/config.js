@@ -8,6 +8,10 @@ export default defineUserConfig({
   title: 'Jimming 的笔记本',
   description: '前端 / 工程实践 / 随手记',
 
+  // GitHub Pages 是 https://jimmingkr3.github.io/Jimming-Remark/
+  // 本地 dev 仍用根路径，只有生产构建才加子目录前缀
+  base: process.env.NODE_ENV === 'production' ? '/Jimming-Remark/' : '/',
+
   bundler: viteBundler({
     viteOptions: {
       plugins: [UnoCSS({ configFile: 'uno.config.js' })],

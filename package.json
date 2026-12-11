@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Jimming 的个人技术笔记",
+  "packageManager": "pnpm@11.5.1",
   "scripts": {
     "dev": "vuepress dev docs",
     "build": "vuepress build docs",
